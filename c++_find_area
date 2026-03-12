@@ -1,0 +1,22 @@
+/*
+Programa: Cálculo da Área do Quadrado
+Autor1: Felipe Blanco
+Autor: Gabriel Patricio
+Data: 11/03/2026
+Descrição: Programa que calcula a área do quadrado, multiplicando os lados.
+Entrada:
+- lado
+Saída:
+- area
+*/
+#include <iostream>
+float lado;
+float area;
+
+int main () {
+std:: cout << "Descubra a Área do Quadrado. Insira o valor dos lados: " <<s
+std:: cin >> lado;
+area = lado * lado;
+std:: cout << "A área do quadrado é: " << area;
+  return 0;
+}
