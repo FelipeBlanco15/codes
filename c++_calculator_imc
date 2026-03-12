@@ -1,0 +1,52 @@
+/*
+Programa: Programa para calcular o IMC
+Autor: Felipe Blanco
+Data: 11/03/2026
+Descrição:
+Programa feito para calcular o IMC com base no peso e altura.
+
+Entrada:
+- altura e peso
+
+Saída:
+- resultado (IMC)
+*/
+
+#include <iostream>
+
+float altura;
+float peso;
+float resultado;
+float resultado2;
+
+int main ()
+{
+    std::cout << "Digite o seu peso em kg:" << std::endl;
+    std::cin >> peso;
+
+    std::cout << "Agora, digite a sua altura em metros:" << std::endl;
+    std::cin >> altura;
+
+    resultado2 = altura * altura;
+    resultado = peso / resultado2;
+
+    std::cout << "Seu IMC é: " << resultado << std::endl;
+    
+    if (resultado < 18.2) {
+        std::cout << "Você está abaixo do peso";
+    }
+    
+    else if (resultado >= 18.2 && resultado <= 24.09) 
+    {
+        std::cout << "Você está no peso ideal";
+    }
+    else if (resultado >= 25.00 && resultado <= 29.9 )
+    {
+        std::cout << "Você está com excesso de peso";
+    }
+    else if (resultado < 30.0) {
+        std::cout << "Você está com obesidade";
+    }
+
+    return 0;
+}
